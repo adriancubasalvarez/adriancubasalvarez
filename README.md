@@ -1,28 +1,49 @@
 ## Hola, soy Adrian Cubas 👋
 
+**Español** · [English](#hi-im-adrian-cubas-)
+
 Hago proyectos de electrónica con **ESP32 y Arduino** y los explico en mi canal de YouTube.
 
 [![YouTube](https://img.shields.io/badge/YouTube-@Adriancubas1980-red?logo=youtube&logoColor=white)](https://www.youtube.com/@Adriancubas1980)
 
----
+### ⭐ Proyectos destacados
 
-### ⭐ Proyecto destacado: Contador YouTube
-
-Un contador de escritorio con los suscriptores, las vistas y los vídeos de tu canal, en una pantalla táctil de 2,8" con ESP32 (≈ 17 €) o en una OLED (≈ 12 €). Avisos con confeti y luz LED cuando llega un suscriptor o un comentario, historial en microSD y actualización sin cable. Se instala desde Windows sin Arduino IDE.
-
-<a href="https://github.com/adriancubasalvarez/contador-youtube"><img src="https://raw.githubusercontent.com/adriancubasalvarez/contador-youtube/main/docs/preview-cyd.png" alt="Contador YouTube en la pantalla táctil" width="360"></a>
-
-**[Ver el proyecto](https://github.com/adriancubasalvarez/contador-youtube)** · **[Descargar](https://github.com/adriancubasalvarez/contador-youtube/releases/latest)**
-
----
+| Proyecto | Qué es | Empieza aquí |
+|---|---|---|
+| **[Radio Mundial](https://github.com/adriancubasalvarez/radio-mundial)** | Radio por Internet con mapamundi táctil en una Freenove ESP32-S3: unas 3.700 emisoras de 207 países. | [Instalar](https://adriancubasalvarez.github.io/radio-mundial/instalar/) · [Manual](https://adriancubasalvarez.github.io/radio-mundial/manual/es/) |
+| **[TuneAmp32](https://github.com/adriancubasalvarez/tuneamp32)** | Amplificador Bluetooth con ESP32 que se afina a tus altavoces. | [Web](https://adriancubasalvarez.github.io/tuneamp32/) · [Manual](https://adriancubasalvarez.github.io/tuneamp32/manual/) |
+| **[Contador YouTube](https://github.com/adriancubasalvarez/contador-youtube)** | Contador de escritorio con los suscriptores, las vistas y los vídeos de tu canal, en pantalla táctil u OLED. | [Descargar](https://github.com/adriancubasalvarez/contador-youtube/releases/latest) |
 
 ### Otros proyectos
 
 | Proyecto | Qué es |
 |---|---|
-| [Precio de la luz en España](https://github.com/adriancubasalvarez/PRECIO-LUZ-ESP) · [abrir la web](https://adriancubasalvarez.github.io/PRECIO-LUZ-ESP/) | El precio de la electricidad en tiempo real y cuánto ahorras moviendo tus consumos a las horas baratas. |
-| [Materiales del curso de automatización](https://github.com/adriancubasalvarez/FTP_CURSO_AUT_IND) | Materiales para mis clases en Delta Formación. |
+| [TV Mundial Tablet](https://github.com/adriancubasalvarez/tv-mundial-tablet) · [abrir la web](https://adriancubasalvarez.github.io/tv-mundial-tablet/) | La televisión de todo el mundo en un globo, para tablets Android. |
+| [Mis Tickets](https://github.com/adriancubasalvarez/mis-tickets) | App para registrar tickets de gastos sin nube y exportarlos a Excel. |
+
+¿Te gusta lo que hago? Suscríbete al [canal](https://www.youtube.com/@Adriancubas1980), deja una ⭐ en los proyectos o [☕ invítame a un café](https://buymeacoffee.com/adriancubas).
 
 ---
 
-¿Te gusta lo que hago? Suscríbete al [canal](https://www.youtube.com/@Adriancubas1980) y deja una ⭐ en los proyectos.
+## Hi, I'm Adrian Cubas 👋
+
+[Español](#hola-soy-adrian-cubas-) · **English**
+
+I build electronics projects with **ESP32 and Arduino** and explain them on my [YouTube channel](https://www.youtube.com/@Adriancubas1980).
+
+### ⭐ Featured projects
+
+| Project | What it is | Start here |
+|---|---|---|
+| **[Radio Mundial](https://github.com/adriancubasalvarez/radio-mundial)** | Internet radio with a touch world map on a Freenove ESP32-S3: about 3,700 stations from 207 countries. | [Install](https://adriancubasalvarez.github.io/radio-mundial/install/) · [Manual](https://adriancubasalvarez.github.io/radio-mundial/manual/) |
+| **[TuneAmp32](https://github.com/adriancubasalvarez/tuneamp32)** | An ESP32 Bluetooth amplifier that tunes itself to your speakers. | [Website](https://adriancubasalvarez.github.io/tuneamp32/) · [Manual](https://adriancubasalvarez.github.io/tuneamp32/manual/) |
+| **[YouTube Counter](https://github.com/adriancubasalvarez/contador-youtube)** | A desk counter with your channel's subscribers, views and videos, on a touch screen or OLED. | [Download](https://github.com/adriancubasalvarez/contador-youtube/releases/latest) |
+
+### Other projects
+
+| Project | What it is |
+|---|---|
+| [TV Mundial Tablet](https://github.com/adriancubasalvarez/tv-mundial-tablet) · [website](https://adriancubasalvarez.github.io/tv-mundial-tablet/) | World TV on a globe, for Android tablets. |
+| [Mis Tickets](https://github.com/adriancubasalvarez/mis-tickets) | Cloud-free expense receipts app with Excel export (in Spanish). |
+
+Like what I do? Subscribe to the [channel](https://www.youtube.com/@Adriancubas1980), leave a ⭐ on the projects or [☕ buy me a coffee](https://buymeacoffee.com/adriancubas).
